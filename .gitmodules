@@ -1,0 +1,3 @@
+[submodule "week5-publish-terraform"]
+	path = week5-publish-terraform
+	url = https://github.com/marami11/week5-publish-terraform.git
